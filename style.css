@@ -1,5 +1,8 @@
     body {
+      margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #14202b;
+      line-height: 1.6;
     }
     
     .wrap {
@@ -35,6 +38,13 @@
 
     .brand:hover {
       color: #0f6b6b
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 5px;
     }
 
     .menu a {
@@ -122,10 +132,16 @@
       border: 1px solid #d6dfe5;
       border-radius: 10px;
       padding: 20px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .card h3 {
       margin: 0 0 8px 0;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
     }
 
     form {
